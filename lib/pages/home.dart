@@ -78,9 +78,8 @@ class _HomeState extends State<Home> {
       appBar: AppBar(
         title: Row(
           children: [
-            // 1. The Circular Profile / Logo Picture
             ClipRRect(
-              borderRadius: BorderRadius.circular(20), // Makes the image round
+              borderRadius: BorderRadius.circular(20),
               child: InkWell(
                 onTap: () => {
                   LogoutDialog.show(
@@ -102,7 +101,7 @@ class _HomeState extends State<Home> {
                   ),
                 },
                 child: Image.network(
-                  profile['profilePicture'], // Replace with your image URL or asset
+                  profile['profilePicture'],
                   width: 40,
                   height: 40,
                   fit: BoxFit.cover,

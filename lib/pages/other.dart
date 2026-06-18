@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 
-import 'package:flutter_exam/enums/platform.dart';
-
 void goToEmbed(BuildContext context, String platform) {
   context.push('/embed', extra: platform);
 }
@@ -46,7 +44,7 @@ class Other extends StatelessWidget {
                 builder: (BuildContext context) {
                   return Padding(
                     padding: EdgeInsets.symmetric(
-                      horizontal: 8.0, // Left and Right padding
+                      horizontal: 8.0,
                       vertical: 16.0,
                     ),
                     child: Column(
@@ -68,9 +66,7 @@ class Other extends StatelessWidget {
                         const SizedBox(height: 10),
                         Text(
                           value.toFirstUpperCase(),
-                          style: TextStyle(
-                            fontSize: 24.0, // Set size in logical pixels
-                          ),
+                          style: TextStyle(fontSize: 24.0),
                         ),
                         const SizedBox(height: 10),
                         OutlinedButton(

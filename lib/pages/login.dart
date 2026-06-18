@@ -32,7 +32,6 @@ class _LoginState extends State<Login> {
 
     _textController = TextEditingController(text: _myBoundVariable);
 
-    // 4. Listen to changes to sync the field with your variable
     _textController.addListener(() {
       setState(() {
         _myBoundVariable = _textController.text;
@@ -105,7 +104,7 @@ class _LoginState extends State<Login> {
         });
 
         setState(() {
-          isDialogError = false; // Works perfectly!
+          isDialogError = false;
         });
       }
 
@@ -139,7 +138,6 @@ class _LoginState extends State<Login> {
               width: 300, // Fills horizontal space
               child: Stack(
                 children: [
-                  // 1. YouTube Card (Back Layer - Top Left)
                   Positioned(
                     top: 20,
                     left: 20,
@@ -153,10 +151,9 @@ class _LoginState extends State<Login> {
                     ),
                   ),
 
-                  // 2. Spotify Card (Middle Layer - Centered)
                   Positioned(
                     top: 50,
-                    left: 90, // 👈 Slightly overlaps the YouTube card
+                    left: 90,
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(5),
                       child: Image.asset(
@@ -167,10 +164,9 @@ class _LoginState extends State<Login> {
                     ),
                   ),
 
-                  // 3. Facebook Card (Front Layer - Bottom Right)
                   Positioned(
                     top: 80,
-                    left: 160, // 👈 Overlaps the Spotify card
+                    left: 160,
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(5),
                       child: Image.asset(

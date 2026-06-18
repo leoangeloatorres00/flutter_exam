@@ -17,7 +17,6 @@ class OTPDialog extends StatelessWidget {
     required this.onClose,
   });
 
-  // Reusable static function to handle the native showDialog pipeline easily
   static Future<void> show({
     required BuildContext context,
     required String title,
@@ -52,8 +51,7 @@ class OTPDialog extends StatelessWidget {
       content: SizedBox(
         width: 600,
         child: Column(
-          mainAxisSize:
-              MainAxisSize.min, // 👈 CRITICAL: Keeps the dialog height tight
+          mainAxisSize: MainAxisSize.min,
           children: [
             Padding(
               padding: const EdgeInsets.only(top: 0, bottom: 24),

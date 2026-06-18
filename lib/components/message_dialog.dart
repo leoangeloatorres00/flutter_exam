@@ -12,7 +12,6 @@ class MessageDialog extends StatelessWidget {
     required this.buttonText,
   });
 
-  // Reusable static function to handle the native showDialog pipeline easily
   static Future<void> show({
     required BuildContext context,
     required String title,
@@ -47,7 +46,7 @@ class MessageDialog extends StatelessWidget {
         const Divider(),
         Center(
           child: TextButton(
-            onPressed: () => Navigator.of(context).pop(), // Close the dialog
+            onPressed: () => Navigator.of(context).pop(),
             style: TextButton.styleFrom(
               overlayColor: Colors.transparent,
               padding: EdgeInsets.only(top: 16, bottom: 24),

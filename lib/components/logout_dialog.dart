@@ -16,7 +16,6 @@ class LogoutDialog extends StatelessWidget {
     required this.onConfirm,
   });
 
-  // Reusable static function to handle the native showDialog pipeline easily
   static Future<void> show({
     required BuildContext context,
     required String title,
@@ -55,8 +54,8 @@ class LogoutDialog extends StatelessWidget {
               width: double.infinity,
               child: OutlinedButton(
                 onPressed: () {
-                  Navigator.of(context).pop(); // Close dialog frame first
-                  onConfirm(); // Execute the separate trigger callback
+                  Navigator.of(context).pop();
+                  onConfirm();
                 },
                 style: OutlinedButton.styleFrom(
                   shape: RoundedRectangleBorder(
